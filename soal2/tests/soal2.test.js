@@ -1,4 +1,5 @@
 const buildApp = require("../../main/app");
+const db = require("../../config/db");
 
 describe("Soal 2 - Truck APIs", () => {
   let app;
@@ -10,6 +11,7 @@ describe("Soal 2 - Truck APIs", () => {
 
   afterAll(async () => {
     await app.close();
+    await db.destroy();
   });
 
   /*
